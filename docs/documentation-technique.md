@@ -8,7 +8,7 @@
 
 ## Liens
 
-- Site en ligne (GitHub Pages) :
+- Site en ligne (GitHub Pages) : https://emmanuela-brou.github.io/cartodrone/
 - Dépôt GitHub :
 - Maquette (Figma) :
 
