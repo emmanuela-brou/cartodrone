@@ -1,43 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
-  <title>Accueil — CartoDrone</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="index.html" aria-current="page">Accueil</a></li>
-        <li><a href="pages/cartographie.html">Cartographie</a></li>
-        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
-        <li><a href="pages/analyses.html">Analyses du sol</a></li>
-        <li><a href="pages/recommandation.html">Recommandation</a></li>
-        <li><a href="pages/a-propos.html">À propos</a></li>
-        <li><a href="pages/contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <h1>CartoDrone</h1>
-
-    <!-- TODO :
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
+    <meta
+      name="description"
+      content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures."
+    />
+    <title>Accueil — CartoDrone</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="entete">
+      <a href="index.html">CartoDrone</a>
+      <nav aria-label="Menu principal">
+        <ul class="navgauche">
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="pages/cartographie.html">Cartographie</a></li>
+          <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+          <li><a href="pages/analyses.html">Analyses du sol</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+        </ul>
+        <img src="images/logo.jpg" alt="logo CartoDrone" />
+        <ul class="navdroit">
+          <li><a href="pages/a-propos.html">À propos</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!--contenu de la page-->
+    <main>
+      <section class="boite1">
+        <img src="images/imgaccueil.jpg" alt="un drone sur une exploitation agricole"/>
+        <h1>CartoDrone Transformer les plans En réussite Agricoles !</h1>
+        <div class="image2">
+        <img src="images/imag2.jpg" alt="une main prélevant un échantillon de sol"/>
+         </div>
+      </section>
+      <section class="boite2">
+        <h3>Présentation du projet</h3>
+        <img src="images/imgobjt.png" alt="un homme pilotant un drone"/>
+        <p>Notre projet est une présentation synoptique et interactive de la cartographie d’un terrain et des propriétés du sol.</p>
+        <h3>Intérêt du projet</h3>
+        <img src="images/imginté.png" alt="un homme de dos dans un champ de maïs"/>
+        <p>Réaliserez un outil de recommandation aux agriculteurs basé sur les résultats de nos analyses.
+        <br>Outil pédagogique pour les futurs élèves qui pourront apprendre.</p>
+      </section>
+      <section class="boite3">
+        <h3>Nos Activités</h3>
+        <h2>Cartographie par drone</h2>
+        <img src="images/drone.jpg" alt="un drone blanc"/>
+        <p>Planification de mission
+        <br>Collecte de donnéés
+        <br>Traitement des données
+        </p>
+        <a href="pages/cartographie.html">Afficher les détails →</a>
+        <h2>Fosse pédologique</h2>
+        <img src="images/fosspédo.jpg" alt="une fosse pédologique avec des outils au alentour"/>
+        <p>Creusez
+        <br>Décrivez
+        <br>Echantillonnez
+        </p>
+        <a href="pages/fosse.html">Afficher les détails →</a>
+        <h2>Analyse du Sol</h2>
+        <img src="images/anasol.jpg" alt="une main tenant un échantillon de terre"/>
+        <p>pH
+        <br>Granulométrie
+        <br>Matière organique
+        <br>Eléments minéral
+        </p>
+        <a href="pages/analyses.html">Afficher les détails →</a>
+      </section>
+      <section class="boite3">
+        <div class="click">
+          <a href="pages/recommandation.html">Notre Recommandation →</a>
+        </div>
+        <div class="image">
+        <img src="images/tomate.jpg" alt="une tomate"/>
+        <img src="images/choux.jpg" alt="une bote de choux"/>
+        <br>
+        <img src="images/maïs.jpg" alt="un épis de maïs"/>
+        <br>
+        <img src="images/aubergine.jpg" alt="des aubergines violette"/>
+        <img src="images/piment.jpg" alt="des piments rouge"/>
+        </div>
+      </section>
+      <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
       (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
       Donnez un accès direct aux trois catégories (cartographie, fosse,
       analyses du sol) et à l'outil de recommandation.
-    -->
-  </main>
+    --></main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+    <footer>
+      <p>CartoDrone · Brief 3 · Décembre 2026 · Emmanuela Brou Grâce KOUAME</p>
+    </footer>
+  </body>
 </html>
