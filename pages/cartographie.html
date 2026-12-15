@@ -11,22 +11,84 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+      <nav aria-label="Menu principal">
+        <ul class="navgauche">
+          <li><a href="../index.html" aria-current="page">Accueil</a></li>
+          <li><a href="../pages/cartographie.html">Cartographie</a></li>
+          <li><a href="../pages/fosse.html">Fosse pédologique</a></li>
+          <li><a href="../pages/analyses.html">Analyses du sol</a></li>
+          <li><a href="../pages/recommandation.html">Recommandation</a></li>
+        </ul>
+        <img src="../images/logo.jpg" alt="logo CartoDrone" />
+        <ul class="navdroit">
+          <li><a href="../pages/a-propos.html">À propos</a></li>
+          <li><a href="../pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
   </header>
-
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <section class="partie1">
+      <h1>Cartographie</h1>
+      <img src="../images/cartoimg.jpg" alt="une main sur une carte tenant une loupe sur une "/>
+      <br>
+      <b>Définir - Localiser - Planifier - Voler - Photographier -  Cartographier</b>
+        <br>
+        <img src="../images/imgplus.jpg" alt="un gps Garmin orange"/>
+    </section>
+    <section class="info">  
+        <h3>Tout savoir sur la cartographie</h3>
+        <h4>C'est quoi cartographier ?</h4>
+        <p>Cartographier c’est représenter <strong>un territoire sur une carte</strong> : on mesure, on organise et on dessine des informations géographiques.</p>
+        <h4>Avec quoi cartographier ?</h4>
+        <p>Cartographier c’est tout une activité  partionnante.
+        <br>Pour  le fait il vous faut trois outils principale : un drone, un GPS et des Logiciels.
+        </p>
+        <h4>Comment cartographier ?</h4>
+        <p>Pour cartographier il vous faut d'abord : </p>
+        <nav class="liste1">
+          <ol>
+            <li>Préparer le s....</li>
+            <li>Prendre les coordonnnées du site avec un GPS ou avec des application comme KoboCollect,QField.</li>
+            <li>Planifier une mission de vol avec le drone sur QGroundControl, Mission Planner.</li>
+            <li>Grâce à une application de pilotage, Faire voler et contrôler le drone pour photographier les site.</li>
+            <li>Traiter les images photographiées avec WebODM, MicMac...</li>
+            <li>Analyser  les données et maintenant Gatographiez.</li>
+          </ol>
+        </nav>   
+    </section>
+    <section class="outils">
+      <h2>Les outils utilisés</h2>
+      <h3>Le GPS</h3>
+      <img src="../images/gps.jpg" alt="image d'un GPS noir model Garmin"/>
+      <p>Le GPS est l’outil qui nous servira à prendre les coordonnées du site à cartographier et les waypoints pour délimiter notre site. Il en existe une multitude de GPS telque le Garmin que nous vous proposons.</p>
+      <h3>Le Drone</h3>
+      <img src="../images/drone.jpg" alt="image d'un drone noir qui survole un champs"/>
+      <p>Le drone est l’outil qui  nous servira à photographier notre partelle dans son ensemble et pour ce faite, une mission de vol est mit en place pour favoriser l’activité. Pour un meilleur vol il a des conditions à respecter : </p>
+         <ul class="liste2">
+          <li>Evaluer le vent, il faut rester sous la limite du constructeur pour éviter les photos floues et une décharge rapide de la batterie.</li>
+          <li>Pas de vol pendant une pluie et présence de brume.</li>
+          <li>Il faut évaluer la lumière du jours pour une bonne luminosité, il est idéal de voler entre 10h-14h.</li>
+          <li>Vérifier le matériel, une batteries bien chargées, cartes SD vides, hélices saines, compare calibré, firmware à jour.</li>
+          <li>Attendre un signal GNSS, c’est-à-dire attendre un nombre de satellites suffisant et le mode GPS avant le décollage.</li>
+        </ul>
+        Toutefois il est important de lire la reglementation aéronautique RACI3009
+        <a href="https://fr.scribd.com.">Reglementation aéronautique</a>
+      <h3>Les Applications et Logiciels</h3>
+      <img src="../images/logiciel.jpg" alt="image fond bleue avec des iconnes d'application"/>
+      <p>Pour réaliser une carte divers logiciels sont utilisés</p>
+        <ul class="liste3">
+          <li>QGIS est le logiciel utilisé pour préparer la mission.</li>
+          <li>Pour la lever au  GPS en plus du Garmin les applications telles que Qfield, KoboCollect/ODK et RTKLIB sont utilisés.</li>
+          <li>Pour choisir la hauteur de vol, régler le recouvrement , la vitesse et la caméra et pour tracer la mission les logiciels comme QGroundControl ou MissionPlanner sont utilisés.</li>
+          <li>WebODM est le logiciel utilisé pour le triatement des photos.</li>
+          <li>QGIS, Python ou encore CloudCompare sont les logiciels pour lanalyser et produire les cartes</li>
+        </ul>
+      <div class="bouton">
+        <img src="../images/carte.jpg" alt="une carte">
+        <br>
+        <a href="../index.html">←  Rétour à l’accueil</a>
+      </div>
+    </section>
 
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
