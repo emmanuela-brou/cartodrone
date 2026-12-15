@@ -10,23 +10,86 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
+  <header class="entete">
+      <nav aria-label="Menu principal">
+        <ul class="navgauche">
+          <li><a href="../index.html" aria-current="page">Accueil</a></li>
+          <li><a href="../pages/cartographie.html">Cartographie</a></li>
+          <li><a href="../pages/fosse.html">Fosse pédologique</a></li>
+          <li><a href="../pages/analyses.html">Analyses du sol</a></li>
+          <li><a href="../pages/recommandation.html">Recommandation</a></li>
+        </ul>
+        <img src="../images/logo.jpg" alt="logo CartoDrone" />
+        <ul class="navdroit">
+          <li><a href="../pages/a-propos.html">À propos</a></li>
+          <li><a href="../pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
   <main>
-    <h1>La fosse pédologique</h1>
+    <section class="haut">
+      <h1>Fosse Pédologique</h1>
+      <img src="../images/fosse1.jpg" alt="une fosse pédologique"/>
+      <br>
+      <b>Creuser - Observer - Délimiter - Nommer - Prélever</b>
+        <br>
+        <img src="../images/sable.jpg" alt="une main tenant du sable"/>
+    </section>
+    <section class="toutsavoir">  
+        <h3>Tout savoir sur une fosse pédologique</h3>
+        <h4>C'est quoi une fosse pédologique</h4>
+        <img src="../images/delimite.jpg" alt="une dame délimitant un site">
+        <p>Une fosse pédologique est un trou creusé dans le sol pour en observer la coupe verticale, appelée profil de sol. Le sol est organisé en couches superposées appelées <strong>horizons</strong>, qui diffèrent par leur couleur, leur texture, leur structure et leur richesse en racines.</p>
+        <h4>Réaliser une fosse en 7 étapes</h4>
+        <h5>Le matériel</h5>
+        <p>Pour réaliser une fosse pédologique il faut être équipé de pelle et pioche, un mètre ruban, truelle, charte de couleurs Munsell, sachets et étiquettes, GPS et d’un appareil photo.</p>
+    </section>
+    <div class="galerie">
+      <img src="../images/mètre.jpg" alt="un mètre maçon"/>
+      <img src="../images/pioche.jpg" alt="une pioche"/>
+      <br>
+      <img src="../images/garmin.jpg" alt="une main tenant un GPS"/>
+      <img src="../images/pelle.jpg" alt="une pelle"/>
+      <br>
+      <img src="../images/trouelle.jpg" alt=" une trouelle"/>
+      <img src="../images/munsell.jpg" alt="code couleur Munsell"/>
+    </div> 
+    <div class="étapes">
+      <h5>Les étapes</h5>
+          <ol>
+            <li><b>Choisir l'emplacement.</b> Prenez un endroit représentatif relevez-le au GPS.</li>
+            <li><b>Creuser.</b> 1 m × 1 m  avec une profondeur de 1,2 m. </li>
+            <li><b>Identifier le profil.</b>Choisissez la paroi tournée vers le soleil. Ne marchez jamais devant, pour ne pas la tasser ou la salir. Avec la truelle, grattez-la pour la rafraîchir.</li>
+            <li><b>Délimiter les horizons.</b> Repérez les changements de couleur et de consistance(par le son), placez des repères (piquets ou clous) et mesurez l'épaisseur de chaque horizon avec le mètre.</li>
+            <li><b>Décrire chaque horizon. </b>Notez la couleur (Munsell), la texture au toucher (test du boudin pour estimer argile, limon et sable), la structure, la présence de racines.</li>
+            <li><b>Prélever les échantillons.</b> Prenez de la terre dans chaque horizon, du bas vers le haut pour éviter de contaminer les couches inférieures. Mettez-la dans un sachet étiqueté (parcelle, horizon, profondeur, date).</li>
+            <li><b>Reboucher.</b> Remettez les horizons dans l'ordre d'origine, la terre du fond d'abord, la terre de surface en dernier. Cela respecte le sol et la sécurité des personnes et des animaux.</li>
+          </ol>
+    </div> 
+    <div class="video">
+      <video controls autoplay loop playsinline width="600">
+         <source src="../videos/" type="video/mp4">
+        </video>
+      </div>
+    <section class="description">
+      <h4>Description des horizons</h4>
+      <p><strong>O : </strong>Litière et matière organique peu décomposée en surface. Souvent absent en zone de culture intensive</p>
+      <p><strong>A : </strong>Enrichi en matière organique, plus sombre. Siège principal de l'activité biologique</p>
+      <p><strong>E : </strong>Appauvri en argile et en fer, de couleur claire. N'existe que dans les sols lessivés.</p>
+      <p><strong>B : </strong>Concentration d'argile, de fer ou d'humus ; structure souvent bien individualisée.</p>
+      <p><strong>C : </strong>Roche meuble altérée, peu affectée par les processus pédologiques</p>
+    </section>
+    <div class="alerte">
+      <img src="../images/alert.jpg" alt="icone de prévention" width="25" height="25"/>
+      <p>
+        <b>
+          Important : tous les horizons ne sont pas présents dans tous les sols. La présence et l'épaisseur de O, E, B dépendent du type de sol. Un sol jeune peut ne montrer que A sur C. Samedi : décrivez ce que vous voyez, n'inventez pas un horizon absent.
+        </b>
+      </p>
+    </div>
+    <div class="bouton">
+      <a href="../index.html">←  Rétour à l’accueil</a>
+    </div>
 
     <!-- TODO :
       Expliquez comment réaliser une fosse pédologique et décrivez les horizons
