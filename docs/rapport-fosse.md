@@ -6,7 +6,7 @@
 
 *Lieu, coordonnées GPS, date, météo, culture précédente, équipe.*
 Lieu : le travail pratique de réalisation d'une fosse pédologique c'est fait sur une parcelle agricole de la DFS
-Les coordonnées GPS : 
+Les coordonnées GPS : N 06.896460° O 005.226370°
 date : le 12 Décembre 2026
 Météo : ciel dégagé et ensoleillé
 Culture précédente : Manioc, anacardier
@@ -31,10 +31,10 @@ La fosse a été realisée sur un sol avec des précendents culturaux,..... Pour
 ## Description des horizons
 
 | Horizon | Profondeur (cm) | Couleur | Texture | Structure | Racines | Observations |
-|AP|0-7/9||---|Sableuse|Granuleux|Présence de racine|trâche de précédent cultural|
-|A1 ou A2 |7/9-35/36|--- |Sableuse|Particulaire |Présence de racine |couleur grisatre avec une texture dure|
-|AB|35/36-58|---|Limono-Sableuse|Polyhédrique|Absence de racine|variation de couleur sombre à clair|
-|B|58-98/110|---|Limono-Sableuse|Plyhédrique|Absence de racine|détachement en particule, sol peu compacte|
+|AP|0-7/9||5/1 1OR|Sableuse|Granuleux|Présence de racine|trâche de précédent cultural|
+|A1 ou A2 |7/9-35/36|4/1 1OR |Sableuse|Particulaire |Présence de racine |couleur grisatre avec une texture dure|
+|AB|35/36-58|5/6 7.5YR|Limono-Sableuse|Polyhédrique|Absence de racine|variation de couleur sombre à clair|
+|B|58-98/110|4/6 5YR|Limono-Sableuse|Plyhédrique|Absence de racine|détachement en particule, sol peu compacte|
 |Bg|98/110-111/120|---|Argileuse|Massique|Absence de racine|Sol compacte et présence de tâche rougeâtre (hydromophie)|
 
 ## Prélèvement des échantillons
