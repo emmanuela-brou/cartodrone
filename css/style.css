@@ -18,19 +18,28 @@
    ========================================================= */
 
 
-/* ===== VARIABLES : charte graphique ===== */
+/* ===== VARIABLES : charte graphique  couleur, police et arrondisszement */
+:root{
+  --bouton:#f77800;
+  --vert-fonce:#1f3d2b;
+  --vert-clair:#bfe3c4;
+  --couleurdefond:#f3f4e6;
+  --gris:#d9d9d9;
+  --couleurtexte:#1a1a1a;
+  --rouge:#b3261e;
+  --blanc:#fff;
+  --police: "Inter", -apple-system, Arial, sans-serif;
+  --rayon: 12px;
+}
 
-
-/* ===== BASE ===== */
+/* ===== BASE ===== * style sur toutes les pages html*/
 
 /* ===== EN-TÊTE ET MENU ===== */
+/*barre de navigation*/
 
-
-/* ===== CONTENU ===== */
 
 
 /* ===== FORMULAIRES ===== */
-
 
 /* ===== PIED DE PAGE ===== */
 
