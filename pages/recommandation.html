@@ -11,24 +11,47 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html" aria-current="page">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <header class="entete">
+      <img src="../images/logo.jpg" alt="logo CartoDrone">
+      <button type="button" class="bouton-menu" aria-expanded="false" aria-controls="menu-principal">☰ Menu</button>
+      <nav aria-label="Menu principal">
+        <ul class="navigue">
+          <li><a href="../index.html" aria-current="page">Accueil</a></li>
+          <li><a href="../pages/cartographie.html">Cartographie</a></li>
+          <li><a href="../pages/fosse.html">Fosse pédologique</a></li>
+          <li><a href="../pages/analyses.html">Analyses du sol</a></li>
+          <li><a href="../pages/recommandation.html">Recommandation</a></li>
+          <li><a href="../pages/a-propos.html">À propos</a></li>
+          <li><a href="../pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
   <main>
-    <h1>Outil de recommandation de cultures</h1>
-
+    <h1>Recommandation</h1>
+    <img src="../images/" alt="">
+    <section class="espaceoutils">
+      <h3>Espace Outils</h3>
+      <h4>Choisir une culture</h4>
+      <div class="image">
+        <img src="../images/tomate.jpg" alt="une tomate">
+        <figcaption>La Tomate</figcaption>
+        <img src="../images/aubergine.jpg" alt="des aubergines violette">
+        <figcaption>L'Aubergine</figcaption>
+        <br>
+        <img src="../images/maïs.jpg" alt="un épis de maïs">
+        <figcaption>Le Maïs</figcaption>
+        <br>
+        <img src="../images/choux.jpg" alt="une bote de choux">
+        <figcaption>Le Choux</figcaption>
+        <img src="../images/piment.jpg" alt="des piments rouge">
+        <figcaption>Le Piment</figcaption>
+        </div>
+        <div class="message">
+          <h4>MESSAGE</h4>
+          <h4>CONSEILS</h4>
+        </div>
+    </section>
     <!-- TODO :
       L'utilisateur choisit une culture. La page lui indique :
       - si la culture peut réussir ou non dans les conditions actuelles du sol ;

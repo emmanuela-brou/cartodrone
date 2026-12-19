@@ -12,6 +12,7 @@
 <body>
   <header class="entete">
       <img src="../images/logo.jpg" alt="logo CartoDrone">
+      <button type="button" class="bouton-menu" aria-expanded="false" aria-controls="menu-principal">☰ Menu</button>
       <nav aria-label="Menu principal">
         <ul class="navigue">
           <li><a href="../index.html" aria-current="page">Accueil</a></li>
@@ -58,29 +59,53 @@
       </div>
     </section>
     <section class="formulaire">
+      <form action="contact.html">
       <fieldset>
         <legend>Formulaire de contact</legend>
-        <div>
+        <div class="renseignement">
           <label for="emailinput">Votre email</label>
           <input type="text" name="email" id="emailinput">
+          <p class="message-erreur"></p>
         </div>
-        <div>
+        <div class="renseignement">
           <label for="profilinput">Votre profil</label>
-          <input type="text" name="profil" id="profilinput">
+          <select id="profilinput" name="profil" required >
+          <option value="">-Choisir-</option>
+          <option>Agriculteur</option>
+          <option>Elève / Etudiant</option>
+          </select>
+          <p class="message-erreur"></p>
         </div>
-        <div>
+        <div class="renseignement">
           <label for="objetinput">Objet de la demande</label>
-          <input type="text" name="objet" id="objetinput">
+          <select id="objetinput" name="objet" required >
+          <option value="">- Choisir -</option>
+          <option>Question sur la cartographie</option>
+          <option>Question sur le sol</option>
+          <option>Conseil de culture</option>
+          </select>
+          <p class="message-erreur"></p>
         </div>
-        <div>
+        <div class="renseignement">
           <label for="cultureinput">Culture cincernée</label>
-          <input type="text" name="culture" id="cultureinput">
+          <select id="cultureinput" name="culture" required>
+          <option value="">-Choisir une culture-</option>
+          <option>Tomate</option>
+          <option>Aubergine</option>
+          <option>Maïs</option>
+          <option>Chou</option>
+          <option>Piment</option>
+          </select>
+          <p class="message-erreur"></p>
         </div>
-        <div>
+        <div class="renseignement">
         <label for="messageinput">Méssage</label>
-        <input type="text" name="message" id="messageinput">
+        <textarea id="messageinput" name="message" required></textarea>
+          <p class="message-erreur"></p>
         </div>
+        <button type="submit" class="bouton-envoyer">Envoyer</button>
       </fieldset>
+      </form>
     </section>
     <a href="../index.html">←  Rétour à l’accueil</a>
     <!-- TODO :
