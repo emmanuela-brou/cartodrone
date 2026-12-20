@@ -1,4 +1,4 @@
-/* =========================================================
+//* =========================================================
    CartoDrone — feuille de style (À ÉCRIRE)
    Une seule feuille pour toutes les pages.
 
@@ -17,33 +17,559 @@
      sont listées ici, en commentaire, pour s'y retrouver.
    ========================================================= */
 
-
 /* ===== VARIABLES : charte graphique  couleur, police et arrondisszement */
-:root{
-  --bouton:#f77800;
-  --vert-fonce:#1f3d2b;
-  --vert-clair:#bfe3c4;
-  --couleurdefond:#f3f4e6;
-  --gris:#d9d9d9;
-  --couleurtexte:#1a1a1a;
-  --rouge:#b3261e;
-  --blanc:#fff;
-  --police: "Inter", -apple-system, Arial, sans-serif;
+:root {
+  --bouton: #f77800;
+  --vert-fonce: #1f3d2b;
+  --vert-clair: #bfe3c4;
+  --couleurdefond: #f3f4e6;
+  --gris: #d9d9d9;
+  --couleurtexte: #1a1a1a;
+  --rouge: #b3261e;
+  --blanc: #fff;
+  --bleu-ciel: #8fd1d6;
+  --police: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
   --rayon: 12px;
 }
 
-/* ===== BASE ===== * style sur toutes les pages html*/
+/* ===== BASE ===== style commun à toutes les pages html */
+*, *::before, *::after {
+   box-sizing: border-box;
+   }
+html { 
+  scroll-padding-top: 90px;
+ }
+body { 
+  margin: 0;
+   font-family: var(--police);
+    color: var(--couleurtexte); 
+    line-height: 1.6;
+     background: var(--blanc);
+ }
+img, video {
+   max-width: 100%;
+    height: auto; 
+    display: block; 
+    margin-inline: auto;
+ }
+main {
+   max-width: 1100px;
+    margin: 0 auto;
+     padding: 16px;
+ }
+main img {
+   border-radius: var(--rayon);
+    margin-block: 16px; 
+ }
+h1 { 
+  text-align: center; 
+  font-size: 1.6rem; 
+  line-height: 1.25;
+ }
+h2, h3, h4 { 
+  text-align: center; 
+  line-height: 1.3;
+ }
+h5 {
+   font-size: 1.05rem; 
+   text-align: center;
+    margin: 16px 0 4px;
+ }
+p { 
+  max-width: 65ch; 
+  margin-inline: auto;
+ }
+a { 
+  color: var(--vert-fonce);
+ }
+section {
+   margin-block: 24px;
+ }
+li {
+   list-style: none; 
+  }
+b, strong { 
+  font-weight: 700;
+ }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--bouton); 
+  outline-offset: 2px;
+}
+/* pour éviter que les lignes d'ecart mélange mes blocs */
+.galerie br, .image br, .imageterrain br { 
+  display: none; 
+}
+
+/* sur tout les titres abordés dans mon html */
+h4, .info h3, .toutsavoir h3, .information h3, .description h3,
+.presentezvous h3, .boite2 h3, .boite3 > h3 {
+  background: var(--gris); 
+  border-radius: 999px; 
+  padding: 6px 20px;
+  width: fit-content; 
+  max-width: 100%; 
+  margin: 24px auto 16px; 
+  font-size: 1rem;
+}
 
 /* ===== EN-TÊTE ET MENU ===== */
 /*barre de navigation*/
+.entete {
+  position: sticky; 
+  top: 0; 
+  z-index: 1000;
+  background: var(--blanc);
+  border-bottom: 3px solid var(--bouton);
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  flex-wrap: wrap;
+  padding: 8px 16px;
+}
+.entete img {
+   height: 60px;
+    width: auto; 
+    margin: 0;
+ }
+.bouton-menu {
+  background: var(--bouton);
+  color: var(--couleurtexte); 
+  border: 0; 
+  border-radius: 8px;
+  padding: 10px 16px; 
+  font: inherit; 
+  font-weight: 600; 
+  cursor: pointer;
+}
+/* style du menu burger */
+.derouler { 
+  display: none; 
+  width: 100%; 
+}
+.bouton-menu[aria-expanded="true"] + .derouler { 
+  display: block; 
+}
+.navigue { 
+  margin: 8px 0 0;
+  padding: 0; display: flex;
+  flex-direction: column; 
+  gap: 4px;
+ }
+.navigue a { 
+  display: block; 
+  padding: 10px 16px; 
+  text-decoration: none; 
+  color: var(--couleurtexte); 
+  border-radius: 8px;
+ }
+.navigue a:hover, .navigue a[aria-current="page"] { 
+  background: var(--bouton); 
+ }
 
+/* ===== CONTENU ===== */
+/*page accueil*/
+.boite1, .boite2, .boite3 {
+   padding: 16px; 
+   border-radius: var(--rayon);
+ }
+.boite1 { 
+  display: grid; 
+  gap: 16px;
+ }
+.visuel { 
+  position: relative;
+ }
+.visuel img {
+   width: 100%; 
+   max-height: 380px; 
+   object-fit: cover;
+   margin: 0; 
+ }
+.visuel h1 {
+  position: absolute;
+  top: 12px; 
+  left: 12px; 
+  right: 12px; 
+  margin: 0; 
+  text-align: left;
+  background: rgba(255, 255, 255, .85); 
+  border-radius: 8px; 
+  padding: 8px 12px;
+}
+.image2 img { 
+  width: 100%; 
+  max-height: 380px; 
+  object-fit: cover; 
+  margin: 0;
+ }
+.boite2 { 
+  text-align: center;
+ }
+.boite3 { 
+  background: var(--gris);
+  margin-block: 16px;
+  text-align: center;
+ }
+.boite3 h2 {
+   margin: 24px 0 0;
+   }
+.boite3 > img { 
+  width: 100%; 
+  max-width: 480px; 
+  max-height: 240px; 
+  object-fit: cover;
+ }
+.boite3 a, .click a, .retour a, .bouton a {
+  display: inline-block; 
+  background: var(--blanc); 
+  border: 1px solid var(--vert-fonce);
+  border-radius: 999px; 
+  padding: 8px 20px; 
+  text-decoration: none; 
+  font-weight: 600;
+}
+.boite3 a:hover, .retour a:hover, .bouton a:hover { 
+  background: var(--bouton);
+ }
+.click, .retour, .bouton { 
+  text-align: center; 
+  margin-block: 16px;
+ }
+.image { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 12px; 
+  justify-content: center;
+ }
+.image > img {
+  width: 140px; 
+  height: 110px; 
+  object-fit: cover; 
+  margin: 0;
+ }
 
+/*page cartographie et fosse pédologique*/
+.partie1, .haut { 
+  text-align: center;
+ }
+.partie1 b, .haut b, main > b {
+  display: block; 
+  background: var(--bleu-ciel); 
+  border-radius: var(--rayon);
+  padding: 12px 16px; 
+  max-width: 520px; 
+  margin-inline: auto;
+}
+main > h1 + img, main > img { 
+  width: 100%; 
+  max-height: 380px; 
+  object-fit: cover;
+ }
+main > b {
+   text-align: center;
+   }
+.info, .outils, .toutsavoir, .information { 
+  text-align: left;
+   padding: 8px 16px;
+   }
+.info p, .outils p, .toutsavoir p, .information p {
+   text-align: left;
+   }
+.outils h2 { 
+  margin-top: 32px;
+ }
+.outils h3 { 
+  background: var(--couleurdefond); 
+  border-radius: var(--rayon); 
+  padding: 6px 16px;
+ }
+.liste1 ol, .liste2, .liste3, .étapes ol {
+  max-width: 65ch; 
+  margin-inline: auto; 
+  padding-left: 24px; 
+  text-align: left;
+}
+.liste1 li, .liste2 li, .liste3 li, .étapes li { 
+  list-style: revert; 
+  margin-bottom: 6px;
+ }
+.étapes h5, .toutsavoir h5 {
+   text-align: left;
+   }
+.étapes { 
+  padding: 8px 16px;
+ }
+.galerie { 
+  display: grid; 
+  grid-template-columns: repeat(2, 1fr);
+   gap: 12px; 
+   padding: 0 16px; 
+ }
+.galerie img { 
+  width: 100%; 
+  height: 150px; 
+  object-fit: cover; 
+  margin: 0;
+ }
+.video { 
+  margin-block: 24px;
+ }
+.video video { 
+  width: 100%; 
+  max-width: 640px; 
+  border-radius: var(--rayon); 
+  background: var(--couleurtexte);
+ }
+.description {
+   padding: 8px 16px;
+   }
+.description p { 
+  background: var(--couleurdefond); 
+  border-radius: var(--rayon); 
+  padding: 12px 16px; 
+  margin-block: 8px;
+ }
+.alerte {
+  display: flex; 
+  gap: 12px; 
+  align-items: flex-start;
+  margin-block: 24px;
+  background: #fff3cd; 
+  border: 2px solid var(--bouton); 
+  border-radius: var(--rayon); 
+  padding: 16px;
+}
+.alerte img { 
+  width: 25px; 
+  height: 25px; 
+  flex: none; 
+  margin: 0; 
+  border-radius: 0; 
+}
+.alerte p {
+   margin: 0; 
+   max-width: none;
+   }
+
+/*page de contact*/
+.tete { 
+  position: relative; 
+  margin-block: 0 24px;
+ }
+.tete img { 
+  width: 100%; 
+  height: 240px; 
+  object-fit: cover; 
+  margin: 0;
+ }
+.tete h1 {
+   position: absolute; 
+   inset: 0; 
+   margin: 0; 
+   display: grid; 
+   place-items: center;
+   }
+.corps { 
+  display: grid; 
+  gap: 16px; 
+  padding: 0 0 16px;
+ }
+.iconmail, .iconmap, .iconcall, .iconagenda {
+  display: grid; 
+  grid-template-columns: auto 1fr; 
+  column-gap: 12px; 
+  align-items: center;
+  background: var(--couleurdefond); 
+  border-radius: var(--rayon); 
+  padding: 16px;
+}
+.iconmail img, .iconmap img, .iconcall img, .iconagenda img {
+  width: 40px; height: 40px; padding: 8px; background: var(--blanc);
+  border-radius: 50%; margin: 0; object-fit: contain;
+}
+.iconmail h3, .iconmap h3, .iconcall h3, .iconagenda h3 {
+   text-align: left; 
+   font-size: 1rem; 
+   margin: 0; 
+  }
+.iconmail p, .iconmap p, .iconcall p, .iconagenda p {
+   grid-column: 1 / -1; 
+   margin: 8px 0 0; max-width: none;
+   }
+
+/*page à-propos*/
+.presentezvous {
+   text-align: center;
+   }
+.presentezvous img {
+   max-width: 100%; 
+   max-height: 420px; 
+   object-fit: cover;
+   }
+.imageterrain { 
+  display: grid; 
+  gap: 12px; 
+  margin-block: 16px; 
+ }
+.imageterrain img { 
+  width: 100%; 
+  height: 280px; 
+  object-fit: cover;
+  margin: 0;
+ }
+
+/*page d'analyse du sol*/
+.information img {
+   width: 100%; 
+   max-height: 320px; 
+   object-fit: cover;
+   }
+
+/*page de recommandation*/
+.espaceoutils { 
+  background: var(--gris); 
+  border-radius: var(--rayon); 
+  padding: 16px;
+ }
+.espaceoutils h4 { 
+  background: var(--blanc);
+ }
+.choixcultures { 
+  display: grid; 
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px; 
+  padding: 0; 
+  margin: 0; 
+  width: 100%; 
+}
+.culturebouton {
+  width: 100%; 
+  background: var(--blanc); 
+  border: 3px solid transparent; 
+  border-radius: var(--rayon);
+  padding: 8px; 
+  font: inherit; 
+  text-align: center; 
+  cursor: pointer;
+}
+.culturebouton img {
+   width: 100%; 
+   height: 110px; 
+   object-fit: cover; 
+   border-radius: 8px; 
+   margin: 0 0 6px; 
+ }
+.culturebouton:hover { 
+  border-color: var(--vert-clair);
+ }
+.culturebouton[aria-pressed="true"] {
+   border-color: var(--vert-fonce); 
+   background: var(--couleurdefond);
+ }
+.message { 
+  display: grid;
+   gap: 16px; 
+   margin-top: 24px; 
+  }
+.message h4 {
+  background: var(--blanc); 
+  border-radius: var(--rayon); 
+  width: 100%; 
+  min-height: 120px;
+  margin: 0; 
+  padding: 12px; 
+  font-size: 1.05rem;
+}
+.message p { 
+  max-width: none; 
+  margin: 0; 
+}
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { border: 1px solid var(--gris); padding: 6px 10px; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+thead { background: var(--couleurdefond); }
 
 /* ===== FORMULAIRES ===== */
+.formulaire {
+  background: url("../images/imgformu.jpg") center / cover no-repeat;
+  border-radius: var(--rayon); 
+  padding: 16px;
+}
+.formulaire fieldset { 
+  border: 2px solid var(--vert-fonce); 
+  border-radius: var(--rayon); 
+  padding: 16px; 
+  background: rgba(255, 255, 255, .92); 
+}
+.formulaire legend { 
+  font-weight: 700; 
+  padding: 0 8px; 
+  background: var(--blanc); 
+  border-radius: 8px; 
+}
+.renseignement { margin-bottom: 16px; }
+.renseignement label { display: block; font-weight: 600; margin-bottom: 4px; }
+.renseignement input, .renseignement select, .renseignement textarea {
+  width: 100%; padding: 10px; font: inherit; background: var(--blanc);
+  border: 2px solid #888; border-radius: 8px;
+}
+.renseignement textarea {
+   min-height: 150px; 
+   resize: vertical; 
+}
+.renseignement input[aria-invalid="true"], .renseignement select[aria-invalid="true"], .renseignement textarea[aria-invalid="true"] { 
+  border-color: var(--rouge); 
+}
+.message-erreur { color: var(--rouge); font-size: .85rem; min-height: 1.1em; margin: 4px 0 0; }
+.bouton-envoyer {
+  background: var(--vert-fonce); 
+  color: var(--blanc); 
+  border: 0; 
+  border-radius: 999px;
+  padding: 12px 28px; 
+  font: inherit; 
+  font-weight: 700; 
+  cursor: pointer;
+}
+.bouton-envoyer:hover { 
+  background: var(--bouton); 
+  color: var(--couleurtexte);
+ }
 
 /* ===== PIED DE PAGE ===== */
-
+footer { 
+  background: var(--vert-fonce); 
+  color: var(--blanc); 
+  padding: 24px 16px; 
+  margin-top: 32px; 
+ }
+footer p { 
+  max-width: none; 
+  margin: 0;
+ }
 
 /* ===== RESPONSIVE ===== */
-
-
+/* responsive telephone et tablette */
+@media (min-width: 768px) {
+  h1 { font-size: 2.2rem; }
+  .bouton-menu { display: none; }
+  .entete { flex-wrap: nowrap; }
+  .derouler, .bouton-menu[aria-expanded="true"] + .derouler { display: block; width: auto; }
+  .navigue { flex-direction: row; margin: 0; gap: 2px; }
+  .navigue a { padding: 8px 10px; font-size: .9rem; }
+  .boite1 { grid-template-columns: 2fr 1fr; align-items: center; }
+  .galerie { grid-template-columns: repeat(3, 1fr); }
+  .corps { grid-template-columns: repeat(2, 1fr); }
+  .imageterrain { grid-template-columns: repeat(2, 1fr); }
+  .choixcultures { grid-template-columns: repeat(5, 1fr); }
+  .message { grid-template-columns: 1fr 1fr; }
+  .tete img { height: 300px; }
+}
+/* responsive ordinateur */
+@media (min-width: 1024px) {
+  .navigue a { font-size: 1rem; padding: 8px 16px; }
+  main { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
