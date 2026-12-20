@@ -1,4 +1,4 @@
-//* =========================================================
+/* =========================================================
    CartoDrone — feuille de style (À ÉCRIRE)
    Une seule feuille pour toutes les pages.
 
@@ -18,6 +18,7 @@
    ========================================================= */
 
 /* ===== VARIABLES : charte graphique  couleur, police et arrondisszement */
+
 :root {
   --bouton: #f77800;
   --vert-fonce: #1f3d2b;
@@ -166,7 +167,7 @@ h4, .info h3, .toutsavoir h3, .information h3, .description h3,
   background: var(--bouton); 
  }
 
-/* ===== CONTENU ===== */
+//* ===== CONTENU ===== */
 /*page accueil*/
 .boite1, .boite2, .boite3 {
    padding: 16px; 
@@ -264,25 +265,25 @@ main > h1 + img, main > img {
   width: 100%; 
   max-height: 380px; 
   object-fit: cover;
- }
+}
 main > b {
    text-align: center;
-   }
+}
 .info, .outils, .toutsavoir, .information { 
   text-align: left;
    padding: 8px 16px;
-   }
+}
 .info p, .outils p, .toutsavoir p, .information p {
    text-align: left;
-   }
+}
 .outils h2 { 
   margin-top: 32px;
- }
+}
 .outils h3 { 
   background: var(--couleurdefond); 
   border-radius: var(--rayon); 
   padding: 6px 16px;
- }
+}
 .liste1 ol, .liste2, .liste3, .étapes ol {
   max-width: 65ch; 
   margin-inline: auto; 
@@ -292,43 +293,43 @@ main > b {
 .liste1 li, .liste2 li, .liste3 li, .étapes li { 
   list-style: revert; 
   margin-bottom: 6px;
- }
+}
 .étapes h5, .toutsavoir h5 {
    text-align: left;
-   }
+}
 .étapes { 
   padding: 8px 16px;
- }
+}
 .galerie { 
   display: grid; 
   grid-template-columns: repeat(2, 1fr);
    gap: 12px; 
    padding: 0 16px; 
- }
+}
 .galerie img { 
   width: 100%; 
   height: 150px; 
   object-fit: cover; 
   margin: 0;
- }
+}
 .video { 
   margin-block: 24px;
- }
+}
 .video video { 
   width: 100%; 
   max-width: 640px; 
   border-radius: var(--rayon); 
   background: var(--couleurtexte);
- }
+}
 .description {
    padding: 8px 16px;
-   }
+}
 .description p { 
   background: var(--couleurdefond); 
   border-radius: var(--rayon); 
   padding: 12px 16px; 
   margin-block: 8px;
- }
+}
 .alerte {
   display: flex; 
   gap: 12px; 
@@ -349,7 +350,7 @@ main > b {
 .alerte p {
    margin: 0; 
    max-width: none;
-   }
+}
 
 /*page de contact*/
 .tete { 
