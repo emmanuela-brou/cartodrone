@@ -12,9 +12,9 @@
 </head>
 <body>
   <header class="entete">
-      <img src="../images/logo.jpg" alt="logo CartoDrone">
+      <img src="../images/logo.jpg" alt="logo CartoDrone" width="180" height="60">
       <button type="button" class="bouton-menu" aria-expanded="false" aria-controls="menu-principal">☰ Menu</button>
-      <nav aria-label="Menu principal">
+      <nav aria-label="Menu principal" id="menu-principal" class="derouler">
         <ul class="navigue">
           <li><a href="../index.html" aria-current="page">Accueil</a></li>
           <li><a href="../pages/cartographie.html">Cartographie</a></li>
@@ -31,27 +31,25 @@
     <h1>Recommandation</h1>
     <img src="../images/" alt="">
     <section class="espaceoutils">
-      <h3>Espace Outils</h3>
+      <h2>Espace Outils</h2>
       <h4>Choisir une culture</h4>
       <div class="image">
-        <img src="../images/tomate.jpg" alt="une tomate">
-        <figcaption>La Tomate</figcaption>
-        <img src="../images/aubergine.jpg" alt="des aubergines violette">
-        <figcaption>L'Aubergine</figcaption>
-        <br>
-        <img src="../images/maïs.jpg" alt="un épis de maïs">
-        <figcaption>Le Maïs</figcaption>
-        <br>
-        <img src="../images/choux.jpg" alt="une bote de choux">
-        <figcaption>Le Choux</figcaption>
-        <img src="../images/piment.jpg" alt="des piments rouge">
-        <figcaption>Le Piment</figcaption>
+        <ul class="choixcultures">
+        <li><button type="button" class="culturebouton" data-culture="tomate" aria-pressed="false"><img src="../images/tomate.jpg" alt="une tomate">La Tomate</button></li>
+        <li><button type="button" class="culturebouton" data-culture="aubergine" aria-pressed="false"><img src="../images/aubergine.jpg" alt="des aubergines violette">L'Aubergine</button></li>
+        <li><button type="button" class="culturebouton" data-culture="mais" aria-pressed="false"><img src="../images/maïs.jpg" alt="un épis de maïs">Le Maïs</button></li>
+        <li><button type="button" class="culturebouton" data-culture="chou" aria-pressed="false"><img src="../images/choux.jpg" alt="une bote de choux">Le Chou</button></li>
+        <li><button type="button" class="culturebouton" data-culture="piment" aria-pressed="false"><img src="../images/piment.jpg" alt="des piments rouge">Le Piment</button></li>
+      </ul>
         </div>
         <div class="message">
           <h4>MESSAGE</h4>
           <h4>CONSEILS</h4>
         </div>
     </section>
+    <div class="retour">
+      <a href="../index.html">←  Rétour à l’accueil</a>
+    </div>
     <!-- TODO :
       L'utilisateur choisit une culture. La page lui indique :
       - si la culture peut réussir ou non dans les conditions actuelles du sol ;

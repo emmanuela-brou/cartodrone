@@ -11,9 +11,9 @@
 </head>
 <body>
   <header class="entete">
-      <img src="../images/logo.jpg" alt="logo CartoDrone">
+      <img src="../images/logo.jpg" alt="logo CartoDrone" width="180" height="60">
       <button type="button" class="bouton-menu" aria-expanded="false" aria-controls="menu-principal">☰ Menu</button>
-      <nav aria-label="Menu principal">
+      <nav aria-label="Menu principal" id="menu-principal" class="derouler">
         <ul class="navigue">
           <li><a href="../index.html" aria-current="page">Accueil</a></li>
           <li><a href="../pages/cartographie.html">Cartographie</a></li>
@@ -107,7 +107,9 @@
       </fieldset>
       </form>
     </section>
-    <a href="../index.html">←  Rétour à l’accueil</a>
+    <div class="retour">
+      <a href="../index.html">←  Rétour à l’accueil</a>
+    </div>
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
       ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
